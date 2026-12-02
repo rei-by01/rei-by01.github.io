@@ -1,0 +1,30 @@
+/*藤色のカラーコード#bbbcde*/  /*CSSのコメントアウト*/ 
+
+
+body {
+  background:#bbbcde;
+  color:#204d4d;
+}
+
+
+h1{color:#e60033;
+  font-size: 60px;
+  text-align: center;
+}
+
+p {color: #204d4d; 
+  font-size: 20px;
+  font-family: serif;
+}
+
+
+div {
+  width: 250px;
+  margin-bottom: 5px;
+  border: 2px solid blue;
+}
+#taller {height: 50px;}
+
+footer{
+  color:#f7ff8e;
+}
